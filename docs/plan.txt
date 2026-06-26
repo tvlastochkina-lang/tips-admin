@@ -1,0 +1,4 @@
+* Main information Modal
+  * Fields
+  * Save
+  * Errors
